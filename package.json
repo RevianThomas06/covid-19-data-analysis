@@ -1,0 +1,11 @@
+{
+  "name": "covid-19-data-analysis",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
